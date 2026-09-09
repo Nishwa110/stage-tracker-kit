@@ -1,6 +1,6 @@
-# Frontend Fixer
+# Frontend Changes
 
-I have an HTML file, can you make chnages in its frontend?
+I have to change its frontend
 
 This project was built with [Lovable](https://lovable.dev).
 
